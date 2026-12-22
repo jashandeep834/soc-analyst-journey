@@ -9,8 +9,6 @@ Date: 22 Dec 2026
 - [ ] LinkedIn headline updated
 - [ ] Notes folder created
 
-## My target role
-Junior SOC Analyst (L1), London, 2028, licensed sponsor, £34,000+
 
 ## Next
 Module 1: Networking for Security — OSI/TCP-IP, ports, DNS
