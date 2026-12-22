@@ -1,6 +1,6 @@
 # SOC Analyst Journey — Jashandeep Singh
 
-BSc Computer Science | MSc Cyber Security, University of West London (2027–2028)
+BSc Computer Science
 Aspiring SOC Analyst specialising in security operations, SIEM detection, and AI-assisted investigation.
 
 ## What I'm building
